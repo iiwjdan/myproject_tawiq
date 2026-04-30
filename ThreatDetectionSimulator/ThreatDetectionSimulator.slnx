@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ThreatDetectionSimulator.Tests/ThreatDetectionSimulator.Tests.csproj" />
+  <Project Path="ThreatDetectionSimulator/ThreatDetectionSimulator.csproj" />
+</Solution>

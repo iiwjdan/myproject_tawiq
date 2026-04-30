@@ -1,0 +1,51 @@
+# C#/.NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+packages/
+*.nupkg
+*.snupkg
+
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Test results
+TestResults/
+*.trx
+coverage*.xml
+coverage*.json
+
+# User-specific
+*.rsuser
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+
+# SQLite databases (runtime artifacts)
+*.db
+*.db-shm
+*.db-wal
+
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.log
+.vscode/
+.idea/
+
+# Claude / AI tool files
+.claude/
+CLAUDE.md
+.specify/
